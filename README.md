@@ -14,8 +14,16 @@ Release workflow of the ExiledAnvil repository as soon as it is published.
 | --- | --- | --- |
 | Windows | `ExiledAnvil-<version>-windows-amd64-setup.exe` | Installer: installs ExiledAnvil and adds it to the Start menu. |
 | Windows | `ExiledAnvil-<version>-windows-amd64-portable.zip` | Portable: unzip anywhere and run `ExiledAnvil.exe`; nothing is installed. |
+| macOS | `ExiledAnvil-<version>-macos-universal.dmg` | Open it and drag ExiledAnvil to Applications. Apple silicon and Intel. |
+| macOS | `ExiledAnvil-<version>-macos-universal.zip` | The same app, zipped. |
+| Linux | `ExiledAnvil-<version>-linux-x86_64.AppImage` | `chmod +x` it and run it; nothing is installed. |
+| Linux | `ExiledAnvil-<version>-linux-amd64.deb` | Package for Debian and Ubuntu. |
+| Linux | `ExiledAnvil-<version>-linux-x86_64.rpm` | Package for Fedora and openSUSE. |
 
-Builds for other systems will appear in the same releases when they are made.
+The macOS app is not notarized by Apple: the first time, right-click it and
+choose **Open**. On Linux it needs GTK 4 and WebKitGTK 6.0, which the
+packages install for you.
+
 Every release has a `SHA256SUMS.txt` to check the files against.
 
 ## Versions
