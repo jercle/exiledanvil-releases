@@ -1,6 +1,6 @@
 cask "exiledanvil" do
-  version "0.2.10"
-  sha256 "829b4197a811097158712a6afd83eedbe2f5fb79fd1b474bbd03ccf2888e8408"
+  version "0.2.11"
+  sha256 "5d2636f35ff13a72f58fc1813c72990d12ac400b74a01a06084363de12726104"
 
   url "https://github.com/jercle/exiledanvil-releases/releases/download/v#{version}/ExiledAnvil-#{version}-macos-universal.dmg"
   name "ExiledAnvil"
